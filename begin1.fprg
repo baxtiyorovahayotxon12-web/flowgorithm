@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="begin1"/>
+        <attribute name="authors" value="IT Park Bagat 10"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-27 01:49:57 "/>
+        <attribute name="created" value="SVQgUGFyayBCYWdhdCAxMDtERVNLVE9QLVFHMEJCRTA7MjAyNi0xMS0yNzsiMDE6MTk6NTIgIjszNDUz"/>
+        <attribute name="edited" value="SVQgUGFyayBCYWdhdCAxMDtERVNLVE9QLVFHMEJCRTA7MjAyNi0xMS0yNzsiMDE6NDk6NTcgIjsxOzM1Njk="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b" type="Integer" array="False" size=""/>
+            <output expression="&quot;kvadratning tomonini kiriting &quot;" newline="True"/>
+            <input variable="a"/>
+            <assign variable="b" expression="4*a"/>
+            <output expression="&quot;kvadratning peremetri &quot;&amp;b" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
