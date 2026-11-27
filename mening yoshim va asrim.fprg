@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="mening yoshim va asrim"/>
+        <attribute name="authors" value="IT PARK 7"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-10-12 03:51:59 "/>
+        <attribute name="created" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTEwLTEyOyIwMzozNDowMSAiOzI4NTU="/>
+        <attribute name="edited" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTEwLTEyOyIwMzo1MTo1OSAiOzE7Mjk3NQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="yilimiz, yosh, asr" type="Integer" array="False" size=""/>
+            <output expression="&quot;tug'ilgan yilingizni kiriting&quot;" newline="True"/>
+            <input variable="yilimiz"/>
+            <assign variable="yosh" expression="2026 - yilimiz"/>
+            <assign variable="asr" expression="yilimiz/100+1"/>
+            <output expression="&quot;sizning tug'ilgan asringiz &quot;&amp;asr" newline="True"/>
+            <output expression="&quot;yoshingiz &quot; &amp;yosh" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

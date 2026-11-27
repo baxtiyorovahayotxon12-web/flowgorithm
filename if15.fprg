@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="if15"/>
+        <attribute name="authors" value="IT PARK 7"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-10-30 03:39:21 "/>
+        <attribute name="created" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTEwLTMwOyIwMzoyMDo1MiAiOzI4NTY="/>
+        <attribute name="edited" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTEwLTMwOyIwMzozOToyMSAiOzE7Mjk3MA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b, c, k, q" type="Integer" array="False" size=""/>
+            <input variable="a"/>
+            <input variable="b"/>
+            <input variable="c"/>
+            <assign variable="k" expression="0"/>
+            <if expression="a&lt;b">
+                <then>
+                    <assign variable="k" expression="k+a"/>
+                </then>
+                <else>
+                    <assign variable="k" expression="k+a"/>
+                </else>
+            </if>
+            <if expression="c&lt;k">
+                <then>
+                    <assign variable="k" expression="a+b"/>
+                </then>
+                <else>
+                    <assign variable="k" expression="k+c"/>
+                </else>
+            </if>
+            <output expression="&quot;eng katta ikkidasini yig'indisi &quot; &amp;k" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

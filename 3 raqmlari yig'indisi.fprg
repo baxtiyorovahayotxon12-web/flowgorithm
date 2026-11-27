@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="3 raqmlari yig'indisi"/>
+        <attribute name="authors" value="IT PARK 7"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-10-19 04:24:38 "/>
+        <attribute name="created" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTEwLTE5OyIwNDoxOToxMyAiOzI4Njk="/>
+        <attribute name="edited" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTEwLTE5OyIwNDoyNDozOCAiOzE7Mjk4MA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="abc, f, t, r, e" type="Real" array="False" size=""/>
+            <output expression="&quot;uch xonali son kiriting&quot;" newline="True"/>
+            <input variable="abc"/>
+            <assign variable="f" expression="int(abc/100)"/>
+            <assign variable="t" expression="int(abc/10)%10"/>
+            <assign variable="r" expression="abc%10"/>
+            <assign variable="e" expression="f+t+r"/>
+            <output expression="&quot;raqamlari yig'indisi &quot; &amp;e&amp; &quot;ga teng&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

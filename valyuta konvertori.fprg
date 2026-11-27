@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="valyuta konvertori"/>
+        <attribute name="authors" value="IT PARK 7"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-10-12 04:08:21 "/>
+        <attribute name="created" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTEwLTEyOyIwMzo1NzozNiAiOzI4Njg="/>
+        <attribute name="edited" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTEwLTEyOyIwNDowODoyMSAiOzE7Mjk2Nw=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="som, AQSH, dollor" type="Real" array="False" size=""/>
+            <output expression="&quot;summani kiriting&quot;" newline="True"/>
+            <input variable="som"/>
+            <output expression="&quot;dollor kursini kiriting&quot;" newline="True"/>
+            <input variable="AQSH"/>
+            <assign variable="dollor" expression="som/AQSH"/>
+            <output expression="&quot;somingiz aqsh dollorida &quot; &amp;dollor" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

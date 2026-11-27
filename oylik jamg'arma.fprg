@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="oylik jamg'arma"/>
+        <attribute name="authors" value="IT PARK 7"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-10-16 04:08:38 "/>
+        <attribute name="created" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTEwLTE2OyIwMzo0MzozMCAiOzI4NjE="/>
+        <attribute name="edited" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTEwLTE2OyIwNDowODozOCAiOzE7Mjk3OQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="stipendiya, xarajat, qoldik, jamiqoldik, i" type="Integer" array="False" size=""/>
+            <output expression="&quot;6 oy dagi stipendiyani va xarajatlaringni kirit&quot;" newline="True"/>
+            <assign variable="jamiqoldik" expression="0"/>
+            <for variable="i" start="1" end="6" direction="inc" step="1">
+                <input variable="stipendiya"/>
+                <input variable="xarajat"/>
+                <assign variable="qoldik" expression="stipendiya-xarajat"/>
+                <output expression="&quot; bu oyda &quot; &amp; qoldik &amp; &quot;so'm mablag' orttirding&quot;" newline="True"/>
+                <assign variable="jamiqoldik" expression="jamiqoldik+qoldik"/>
+            </for>
+            <output expression="&quot;6 oyda &quot; &amp; jamiqoldik &amp; &quot;so'm orttirding&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

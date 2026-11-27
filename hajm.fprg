@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="hajm"/>
+        <attribute name="authors" value="IT PARK 7"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-10-19 03:30:48 "/>
+        <attribute name="created" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTEwLTE5OyIwMzoyODozNiAiOzI4NzM="/>
+        <attribute name="edited" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTEwLTE5OyIwMzozMDo0OCAiOzE7Mjk3Nw=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="bayt, kb" type="Integer" array="False" size=""/>
+            <output expression="&quot;baytni kiriting&quot;" newline="True"/>
+            <input variable="bayt"/>
+            <assign variable="kb" expression="int(bayt/1024)"/>
+            <output expression="kb&amp;&quot;kilobayt&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="if13"/>
+        <attribute name="authors" value="IT PARK 7"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-10-30 04:07:28 "/>
+        <attribute name="created" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTEwLTMwOyIwMzo0MDo0MSAiOzI4NTY="/>
+        <attribute name="edited" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTEwLTMwOyIwNDowNzoyOCAiOzE7Mjk3Mw=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b, c, m" type="Integer" array="False" size=""/>
+            <input variable="a"/>
+            <input variable="b"/>
+            <input variable="c"/>
+            <if expression="(a&gt;=b and a&lt;=c)or (a&gt;=c and a&lt;=b)">
+                <then>
+                    <assign variable="m" expression="a"/>
+                </then>
+                <else>
+                    <if expression="(b&gt;=a and b&lt;=c)or (b&gt;=c and b&lt;=a)">
+                        <then>
+                            <assign variable="m" expression="b"/>
+                        </then>
+                        <else>
+                            <assign variable="m" expression="c"/>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

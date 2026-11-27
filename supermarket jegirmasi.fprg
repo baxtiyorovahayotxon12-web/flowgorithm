@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="supermarket jegirmasi"/>
+        <attribute name="authors" value="IT PARK 7"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-10-12 04:31:56 "/>
+        <attribute name="created" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTEwLTEyOyIwNDoxODozNCAiOzI4NjQ="/>
+        <attribute name="edited" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTEwLTEyOyIwNDozMTo1NiAiOzE7Mjk3MQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="xarit" type="Real" array="False" size=""/>
+            <output expression="&quot;xarit summasini kiriting&quot;" newline="True"/>
+            <input variable="xarit"/>
+            <if expression="xarit&gt;500000">
+                <then>
+                    <assign variable="xarit" expression="xarit*0.9"/>
+                </then>
+                <else>
+                    <if expression="xarit&gt;100000">
+                        <then>
+                            <assign variable="xarit" expression="xarit*0.95"/>
+                        </then>
+                        <else/>
+                    </if>
+                </else>
+            </if>
+            <output expression="&quot;sizning yakuniy summangiz &quot;&amp;xarit" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="toq juft son karra jadvali"/>
+        <attribute name="authors" value="IT PARK 7"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-10-16 03:43:26 "/>
+        <attribute name="created" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTEwLTE2OyIwMzozMTowMCAiOzI4NTU="/>
+        <attribute name="edited" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTEwLTE2OyIwMzo0MzoyNiAiOzE7Mjk3NA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n, i" type="Integer" array="False" size=""/>
+            <output expression="&quot;ixtyoriy sonni kiriting&quot;" newline="True"/>
+            <input variable="n"/>
+            <if expression="n%2==0">
+                <then>
+                    <output expression="&quot;juft son&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;toq son&quot;" newline="True"/>
+                </else>
+            </if>
+            <for variable="i" start="1" end="10" direction="inc" step="1">
+                <output expression="n*i &amp; &quot;, &quot;" newline="False"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>

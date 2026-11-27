@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="a,b kesma"/>
+        <attribute name="authors" value="IT PARK 7"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-10-19 03:38:02 "/>
+        <attribute name="created" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTEwLTE5OyIwMzozMDo1MiAiOzI4NjQ="/>
+        <attribute name="edited" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTEwLTE5OyIwMzozODowMiAiOzE7Mjk3NQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="A, B, S" type="Integer" array="False" size=""/>
+            <output expression="&quot;(A&gt;B) sonlarni kiriting&quot;" newline="True"/>
+            <input variable="A"/>
+            <input variable="B"/>
+            <assign variable="S" expression="A/B"/>
+            <output expression="&quot;A kesmada , B kesmani &quot; &amp;S &amp; &quot;marta olish mumkin&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

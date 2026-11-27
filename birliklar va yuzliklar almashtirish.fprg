@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="birliklar va yuzliklar almashtirish"/>
+        <attribute name="authors" value="IT PARK 7"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-10-21 03:55:22 "/>
+        <attribute name="created" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTEwLTIxOyIwMzo0MTo0OCAiOzI4NjQ="/>
+        <attribute name="edited" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTEwLTIxOyIwMzo1NToyMiAiOzE7Mjk2OQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="abc, q, w" type="Integer" array="False" size=""/>
+            <output expression="&quot;uch xonali son kiriting&quot;" newline="True"/>
+            <input variable="abc"/>
+            <assign variable="q" expression="abc%10"/>
+            <assign variable="w" expression="abc/10+q*100"/>
+            <output expression="&quot;hosil bo'lgan son &quot;&amp;w" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

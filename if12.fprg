@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="if12"/>
+        <attribute name="authors" value="IT PARK 7"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-10-30 03:20:43 "/>
+        <attribute name="created" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTEwLTMwOyIwMzowNTo0OSAiOzI4NjU="/>
+        <attribute name="edited" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTEwLTMwOyIwMzoyMDo0MyAiOzE7Mjk2NA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b, c, k" type="Integer" array="False" size=""/>
+            <input variable="a"/>
+            <input variable="b"/>
+            <input variable="c"/>
+            <if expression="a&lt;b">
+                <then>
+                    <assign variable="k" expression="a"/>
+                </then>
+                <else>
+                    <assign variable="k" expression="b"/>
+                </else>
+            </if>
+            <if expression="c&lt;k">
+                <then>
+                    <assign variable="k" expression="c"/>
+                </then>
+                <else/>
+            </if>
+            <output expression="&quot;eng kichigi &quot;&amp;k" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

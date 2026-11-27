@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="balo qo'yuvchi o'qituvchi"/>
+        <attribute name="authors" value="IT PARK 7"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-10-14 03:38:48 "/>
+        <attribute name="created" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTEwLTE0OyIwMzoyNjoyNCAiOzI4NjM="/>
+        <attribute name="edited" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTEwLTE0OyIwMzozODo0OCAiOzE7Mjk4MA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="ball" type="Real" array="False" size=""/>
+            <output expression="&quot;imtihon ballingizni kiriting&quot;" newline="True"/>
+            <input variable="ball"/>
+            <if expression="ball&gt;86">
+                <then>
+                    <output expression="&quot;alo 5&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="ball&gt;71">
+                        <then>
+                            <output expression="&quot;yaxshi 4&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <if expression="ball&gt;56">
+                                <then>
+                                    <output expression="&quot;qoniqarli&quot;" newline="True"/>
+                                </then>
+                                <else>
+                                    <output expression="&quot;yiqildi&quot;" newline="True"/>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

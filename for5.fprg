@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="for5"/>
+        <attribute name="authors" value="IT PARK 7"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-06 04:00:44 "/>
+        <attribute name="created" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTExLTA2OyIwMzo0Nzo0MCAiOzI4NjY="/>
+        <attribute name="edited" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTExLTA2OyIwNDowMDo0NCAiOzE7Mjk2OA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, i, narx" type="Real" array="False" size=""/>
+            <output expression="&quot;bir kg konfet narxini kiriting&quot;" newline="True"/>
+            <input variable="a"/>
+            <for variable="i" start="0.1" end="1" direction="inc" step="0.1">
+                <output expression="i*a" newline="True"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>

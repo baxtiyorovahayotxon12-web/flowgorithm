@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="metr"/>
+        <attribute name="authors" value="IT PARK 7"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-10-19 03:28:12 "/>
+        <attribute name="created" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTEwLTE5OyIwMzoyNjozMSAiOzI4NjY="/>
+        <attribute name="edited" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTEwLTE5OyIwMzoyODoxMiAiOzE7Mjk3NQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="L, M" type="Integer" array="False" size=""/>
+            <output expression="&quot;santimetrni kiriting&quot;" newline="True"/>
+            <input variable="L"/>
+            <assign variable="M" expression="int(L/100)"/>
+            <output expression="M&amp;&quot;metr&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

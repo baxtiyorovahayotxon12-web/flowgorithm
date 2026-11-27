@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="doira"/>
+        <attribute name="authors" value="IT PARK 7"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-10-09 03:47:20 "/>
+        <attribute name="created" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTEwLTA5OyIwMjozMjoyMCAiOzI4NTk="/>
+        <attribute name="edited" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTEwLTA5OyIwMzo0NzoyMCAiOzE7Mjk3NA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, S" type="Real" array="False" size=""/>
+            <output expression="&quot;doiraning radiyusini kiriting&quot;" newline="True"/>
+            <input variable="a"/>
+            <assign variable="S" expression="2*3.14*a"/>
+            <output expression="&quot;doiraning peremetri  &quot; &amp;S" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

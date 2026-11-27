@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="if8"/>
+        <attribute name="authors" value="IT PARK 7"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-10-28 04:05:27 "/>
+        <attribute name="created" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTEwLTI4OyIwMzo1NToyNyAiOzI4NzM="/>
+        <attribute name="edited" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTEwLTI4OyIwNDowNToyNyAiOzE7Mjk3Nw=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b" type="Integer" array="False" size=""/>
+            <input variable="a"/>
+            <input variable="b"/>
+            <if expression="a&gt;b">
+                <then>
+                    <output expression="a" newline="True"/>
+                    <output expression="b" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;kattasi &quot;&amp;b" newline="True"/>
+                    <output expression="&quot;kichik &quot;&amp;a" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

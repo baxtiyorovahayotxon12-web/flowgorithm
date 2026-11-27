@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="tersaki son"/>
+        <attribute name="authors" value="IT PARK 7"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-10-19 04:07:38 "/>
+        <attribute name="created" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTEwLTE5OyIwMzo1NzowMCAiOzI4NjY="/>
+        <attribute name="edited" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTEwLTE5OyIwNDowNzozOCAiOzE7Mjk4MQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="ab, m, f, r" type="Integer" array="False" size=""/>
+            <output expression="&quot;ikki xonali son kiriting&quot;" newline="True"/>
+            <input variable="ab"/>
+            <assign variable="m" expression="int(ab/10)"/>
+            <assign variable="f" expression="ab%10"/>
+            <assign variable="r" expression="f*10+m"/>
+            <output expression="&quot;hosil bo'lgan son &quot; &amp;r" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

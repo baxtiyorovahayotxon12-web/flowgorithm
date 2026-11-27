@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="taxminson"/>
+        <attribute name="authors" value="IT PARK 7"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-10-14 04:29:29 "/>
+        <attribute name="created" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTEwLTE0OyIwMzo0Mjo1NSAiOzI4NjU="/>
+        <attribute name="edited" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTEwLTE0OyIwNDoyOToyOSAiOzE7Mjk4MA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="taxminson, yashirinson" type="Real" array="False" size=""/>
+            <assign variable="yashirinson" expression="67"/>
+            <output expression="&quot;sonni kiriting&quot;" newline="True"/>
+            <input variable="taxminson"/>
+            <while expression="taxminson!=67">
+                <output expression="&quot;yana&quot;" newline="False"/>
+                <input variable="taxminson"/>
+            </while>
+            <output expression="&quot;topdingiz&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

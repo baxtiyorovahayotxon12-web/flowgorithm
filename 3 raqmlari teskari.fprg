@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="3 raqmlari teskari"/>
+        <attribute name="authors" value="IT PARK 7"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-10-19 04:29:49 "/>
+        <attribute name="created" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTEwLTE5OyIwNDoyNTo1MSAiOzI4Njg="/>
+        <attribute name="edited" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTEwLTE5OyIwNDoyOTo0OSAiOzE7Mjk4Nw=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="abc, f, t, r, e" type="Real" array="False" size=""/>
+            <output expression="&quot;uch xonali son kiriting&quot;" newline="True"/>
+            <input variable="abc"/>
+            <assign variable="f" expression="int(abc/100)"/>
+            <assign variable="t" expression="int(abc/10)%10"/>
+            <assign variable="r" expression="abc%10"/>
+            <assign variable="e" expression="r*100+t*10+f"/>
+            <output expression="&quot;son &quot; &amp;e&amp; &quot;ga teng&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

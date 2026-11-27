@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="for2"/>
+        <attribute name="authors" value="IT PARK 7"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-04 03:40:59 "/>
+        <attribute name="created" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTExLTA0OyIwMzozMzo0NiAiOzI4NjU="/>
+        <attribute name="edited" value="SVQgUEFSSyA3O0RFU0tUT1AtNVBLRlJURjsyMDI2LTExLTA0OyIwMzo0MDo1OSAiOzE7Mjk3NQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b, i, n" type="Integer" array="False" size=""/>
+            <output expression="&quot;a va b sonlarni kiriting (a&lt;b)&quot;" newline="True"/>
+            <input variable="a"/>
+            <input variable="b"/>
+            <assign variable="n" expression="0"/>
+            <for variable="i" start="b" end="a" direction="dec" step="1">
+                <output expression="i&amp;&quot; ,&quot;" newline="False"/>
+                <assign variable="n" expression="n+1"/>
+            </for>
+            <output expression="&quot;ekranga &quot;&amp;n&amp;&quot; ta butun son chiqarildi&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
