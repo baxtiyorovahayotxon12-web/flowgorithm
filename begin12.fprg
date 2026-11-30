@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="begin12"/>
+        <attribute name="authors" value="IT Park Bagat 10"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-30 02:24:02 "/>
+        <attribute name="created" value="SVQgUGFyayBCYWdhdCAxMDtERVNLVE9QLVFHMEJCRTA7MjAyNi0xMS0zMDsiMDI6MTc6MDUgIjszNDQ0"/>
+        <attribute name="edited" value="SVQgUGFyayBCYWdhdCAxMDtERVNLVE9QLVFHMEJCRTA7MjAyNi0xMS0zMDsiMDI6MjQ6MDIgIjsxOzM1NDc="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b, s, p" type="Real" array="False" size=""/>
+            <output expression="&quot;to'gri burchakli uchburchakning katetlarini kiriting&quot;" newline="True"/>
+            <input variable="a"/>
+            <input variable="b"/>
+            <assign variable="s" expression="(a*a+b*b)^0.5"/>
+            <assign variable="p" expression="a+b+s"/>
+            <output expression="&quot;uchburchakning gipotenuzasi &quot;&amp;s&amp; &quot; peremetri &quot;&amp;p" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
