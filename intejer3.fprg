@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="intejer3"/>
+        <attribute name="authors" value="IT Park Bagat 10"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-04 01:21:37 "/>
+        <attribute name="created" value="SVQgUGFyayBCYWdhdCAxMDtERVNLVE9QLVFHMEJCRTA7MjAyNi0xMi0wNDsiMDE6MDg6MzQgIjszNDQ3"/>
+        <attribute name="edited" value="SVQgUGFyayBCYWdhdCAxMDtERVNLVE9QLVFHMEJCRTA7MjAyNi0xMi0wNDsiMDE6MjE6MzcgIjsxOzM1NTM="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, n" type="Real" array="False" size=""/>
+            <output expression="&quot;faylni baytlrda kiriting&quot;" newline="True"/>
+            <input variable="a"/>
+            <assign variable="n" expression="a/1024"/>
+            <output expression="&quot;fayl hajmining kilobayti &quot;&amp;n" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

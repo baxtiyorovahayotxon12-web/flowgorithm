@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="integer2"/>
+        <attribute name="authors" value="IT Park Bagat 10"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-02 02:13:18 "/>
+        <attribute name="created" value="SVQgUGFyayBCYWdhdCAxMDtERVNLVE9QLVFHMEJCRTA7MjAyNi0xMi0wMjsiMDI6MTA6NDkgIjszNDQ1"/>
+        <attribute name="edited" value="SVQgUGFyayBCYWdhdCAxMDtERVNLVE9QLVFHMEJCRTA7MjAyNi0xMi0wMjsiMDI6MTM6MTggIjsxOzM1NTI="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b" type="Real" array="False" size=""/>
+            <output expression="&quot;gramni kiriting&quot;" newline="True"/>
+            <input variable="a"/>
+            <assign variable="b" expression="a/1000"/>
+            <output expression="&quot;gramm kgda &quot;&amp;b" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
