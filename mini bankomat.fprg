@@ -1,0 +1,49 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="mini bankomat"/>
+        <attribute name="authors" value="IT Park Bagat 10"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-16 02:24:44 "/>
+        <attribute name="created" value="SVQgUGFyayBCYWdhdCAxMDtERVNLVE9QLVFHMEJCRTA7MjAyNi0xMi0xNjsiMTI6NTQ6MjYgIjszNDU0"/>
+        <attribute name="edited" value="SVQgUGFyayBCYWdhdCAxMDtERVNLVE9QLVFHMEJCRTA7MjAyNi0xMi0xNjsiMDI6MjQ6NDQgIjsxOzM1NTg="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="kod, balans, summa, tanlov, kiritilgankod, keshbek" type="Integer" array="False" size=""/>
+            <output expression="&quot;PIN-kodni kiriting&quot;" newline="True"/>
+            <input variable="kiritilgankod"/>
+            <assign variable="kod" expression="4567"/>
+            <assign variable="balans" expression="200000"/>
+            <if expression="kiritilgankod!=4567">
+                <then>
+                    <output expression="&quot;Xato PIN-kod!&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;1 - Balansni ko&#8216;rish yoki 2 - Pul yechish&quot;" newline="True"/>
+                    <input variable="tanlov"/>
+                    <if expression="tanlov==1">
+                        <then>
+                            <output expression="&quot;Balansingiz: &quot; &amp; balans" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="&quot;Summani kiriting:&quot;" newline="True"/>
+                            <input variable="summa"/>
+                            <if expression="summa &lt;= balans">
+                                <then>
+                                    <assign variable="keshbek" expression="summa*0.01"/>
+                                    <assign variable="balans" expression="balans - summa + keshbek"/>
+                                    <output expression="&quot;Pul yechildi. Keshbek: &quot; &amp; keshbek &amp; &quot; | Qolgan balans: &quot; &amp; balans" newline="True"/>
+                                </then>
+                                <else>
+                                    <output expression="&quot;Mablag' yetarli emas!&quot;" newline="True"/>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
